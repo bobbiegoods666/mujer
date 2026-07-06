@@ -1,0 +1,3 @@
+Reemplaza en el index.html:
+CHECKOUT_PLANO_1_AQUI por el link del Plan Básico
+CHECKOUT_PLANO_2_AQUI por el link del Plan Premium
